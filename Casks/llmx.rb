@@ -2,7 +2,7 @@ cask "llmx" do
   version "0.1.0"
   sha256 "c54f356e4d22e0236fb53f18a93987e570bfe44a66927d2ff8491d686b683336"
 
-  url "https://llmx.dev/downloads/LLMx-macos-arm64.tar.gz"
+  url "https://llmx.dev/downloads/LLMx-macos-arm64.tar.gz?v=#{version}"
   name "LLMx"
   desc "Fast, minimalist Agentic Swarm Development Environment"
   homepage "https://llmx.dev/"
@@ -15,8 +15,8 @@ cask "llmx" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
   depends_on arch: :arm64
+  depends_on macos: :ventura
 
   app "LLMx.app"
   binary "#{appdir}/LLMx.app/Contents/MacOS/llmx"
