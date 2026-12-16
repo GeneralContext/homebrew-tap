@@ -7,19 +7,19 @@ class LlmxCli < Formula
   on_macos do
     on_arm do
       url "https://llmx.dev/downloads/llmx-macos-arm64", using: :nounzip
-      sha256 "a14cd7cf055fc2a51f93dc7ecf6631c04af8d9fd6bba23d5cc8e747a069b7d13"
+      sha256 "a97547e0eb07849eda7412f16e1f9edb34159fb299b0b4bc86f44e1884450cd7"
     end
   end
 
   on_linux do
     on_intel do
       url "https://llmx.dev/downloads/llmx-linux-x86_64-musl.tar.gz"
-      sha256 "115842d6ea9297608f4f33cd2bb4d417a9149f2c3303ff74dacef6ddfd441145"
+      sha256 "34cda38381d967867e44a6133902ed97da16d49d4dcb79b26f767155084b972c"
     end
 
     on_arm do
       url "https://llmx.dev/downloads/llmx-linux-aarch64-musl.tar.gz"
-      sha256 "e6e9b5eb303752f5c28a69801f923e50cadae2c7caec68e2d59748a1d7671e3b"
+      sha256 "a319d12f0076af91e8197af9d7561fd4440feef746e500f52a6e00eb6b5beb7f"
     end
   end
 
