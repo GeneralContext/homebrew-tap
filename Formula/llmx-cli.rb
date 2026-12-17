@@ -14,12 +14,12 @@ class LlmxCli < Formula
   on_linux do
     on_intel do
       url "https://llmx.dev/downloads/llmx-linux-x86_64-musl.tar.gz"
-      sha256 "7c81c6e645a0580584b87378879414fa207b9b05aca63fc566f0963116ba5888"
+      sha256 "d20bf744fc9abd50ca9f7221b8a43d9339b58b332560c39fddd8bac2b4cebce0"
     end
 
     on_arm do
       url "https://llmx.dev/downloads/llmx-linux-aarch64-musl.tar.gz"
-      sha256 "404653a90571c7a3bd5e1ed5182d8e52e0045f4b1ca3f555e037a0cd3e9bdda0"
+      sha256 "ae876222da18844eba52118c63b28615b6ba2b08e28ce75ee1ea42223d4c74c3"
     end
   end
 
