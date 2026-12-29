@@ -1,6 +1,6 @@
 cask "llmx" do
-  version "0.1.1"
-  sha256 "6ebf16cdca9047135bb3a33cb20b0125cd5114fe72d98f7ca1685861e0f485b8"
+  version "0.1.2"
+  sha256 "3e295a02227ba13bda81e1cc4a6091ce487e232d583835adc6d3658abf2ec861"
 
   url "https://llmx.dev/downloads/LLMx-macos-arm64.tar.gz?v=#{version}"
   name "LLMx"

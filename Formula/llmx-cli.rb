@@ -1,25 +1,25 @@
 class LlmxCli < Formula
   desc "Standalone headless CLI and daemon for LLMx"
   homepage "https://llmx.dev/"
-  version "0.1.1"
+  version "0.1.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://llmx.dev/downloads/llmx-macos-arm64", using: :nounzip
-      sha256 "eef795c7ed3a315e5d261b9387ed8a2ee98d97f5b50670b051be3dc4c6335036"
+      sha256 "aa0411cd7464a7aaac07f9ee70a40d5f2d664e727376aab0d5546d88dc465af3"
     end
   end
 
   on_linux do
     on_intel do
       url "https://llmx.dev/downloads/llmx-linux-x86_64-musl.tar.gz"
-      sha256 "e9380bd5a64858d328e577a62804d61acabac3f5f1fa7d18d0d9d0ab91a7df64"
+      sha256 "9d57de7cf413fe7c61299e7222d2a0616f22d9b1a525ea335502cac55e5e2add"
     end
 
     on_arm do
       url "https://llmx.dev/downloads/llmx-linux-aarch64-musl.tar.gz"
-      sha256 "6684f2ae0a80c3861246549b00946593e4c68afc0db7763e74e08e68fac35b2f"
+      sha256 "020b0dbd670831ed4f74e229dec2092e2b65b91bf93b473f684881914f7ae611"
     end
   end
 
