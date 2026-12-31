@@ -26,7 +26,5 @@ cask "llmx" do
   caveats <<~EOS
     Preview builds are currently ad-hoc signed. If macOS Gatekeeper blocks first launch, run:
       xattr -cr "#{appdir}/LLMx.app"
-    or reinstall with:
-      brew install --cask --no-quarantine generalcontext/tap/llmx
   EOS
 end
